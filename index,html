@@ -1,0 +1,771 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+
+<title>Hminh⚡️xHLong🍏</title>
+
+<style>
+*{
+  box-sizing:border-box;
+  -webkit-tap-highlight-color:transparent;
+}
+
+html,
+body{
+  width:100%;
+  min-height:100%;
+}
+
+body{
+  margin:0;
+  min-height:100vh;
+  overflow:hidden;
+  font-family:Arial,sans-serif;
+  color:#fff;
+
+  background:
+    radial-gradient(
+      circle at 50% -10%,
+      #315f91 0%,
+      #142f52 27%,
+      #080d19 58%,
+      #02040a 100%
+    );
+}
+
+/* =========================
+   TUYẾT
+========================= */
+
+#snow{
+  position:fixed;
+  inset:0;
+  z-index:1;
+  overflow:hidden;
+  pointer-events:none;
+}
+
+.snowflake{
+  position:absolute;
+  top:-50px;
+  color:#fff;
+  pointer-events:none;
+  user-select:none;
+
+  text-shadow:
+    0 0 5px #fff,
+    0 0 13px #b8efff,
+    0 0 25px #36d9ff;
+
+  animation:snowFall linear infinite;
+}
+
+@keyframes snowFall{
+  0%{
+    transform:
+      translate3d(0,-50px,0)
+      rotate(0deg);
+  }
+
+  25%{
+    transform:
+      translate3d(28px,27vh,0)
+      rotate(90deg);
+  }
+
+  50%{
+    transform:
+      translate3d(-25px,54vh,0)
+      rotate(180deg);
+  }
+
+  75%{
+    transform:
+      translate3d(30px,81vh,0)
+      rotate(270deg);
+  }
+
+  100%{
+    transform:
+      translate3d(-15px,115vh,0)
+      rotate(360deg);
+  }
+}
+
+/* =========================
+   NỀN PHÁT SÁNG
+========================= */
+
+body::before,
+body::after{
+  content:"";
+  position:fixed;
+  z-index:0;
+  pointer-events:none;
+  border-radius:50%;
+  filter:blur(65px);
+}
+
+body::before{
+  width:260px;
+  height:260px;
+  left:-100px;
+  top:10%;
+  background:#00bfff;
+  opacity:.22;
+
+  animation:
+    glowMove1 8s ease-in-out infinite alternate;
+}
+
+body::after{
+  width:280px;
+  height:280px;
+  right:-110px;
+  bottom:8%;
+  background:#665cff;
+  opacity:.18;
+
+  animation:
+    glowMove2 10s ease-in-out infinite alternate;
+}
+
+@keyframes glowMove1{
+  to{
+    transform:
+      translate(80px,70px)
+      scale(1.25);
+  }
+}
+
+@keyframes glowMove2{
+  to{
+    transform:
+      translate(-70px,-50px)
+      scale(1.2);
+  }
+}
+
+/* =========================
+   KHUNG
+========================= */
+
+.wrap{
+  width:100%;
+  min-height:100vh;
+
+  display:grid;
+  place-items:center;
+
+  padding:16px;
+
+  position:relative;
+  z-index:2;
+}
+
+/* =========================
+   APP CHÍNH
+========================= */
+
+.card{
+  position:relative;
+
+  width:min(560px,100%);
+  max-width:560px;
+
+  padding:28px;
+
+  border-radius:27px;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(15,31,52,.92),
+      rgba(3,10,20,.88)
+    );
+
+  border:1px solid rgba(96,225,255,.32);
+
+  backdrop-filter:blur(20px);
+  -webkit-backdrop-filter:blur(20px);
+
+  box-shadow:
+    0 20px 70px rgba(0,0,0,.55),
+    0 0 30px rgba(0,196,255,.12),
+    inset 0 1px 0 rgba(255,255,255,.12),
+    inset 0 0 35px rgba(0,196,255,.035);
+
+  overflow:hidden;
+}
+
+/* =========================
+   LOGIN
+========================= */
+
+.login-card{
+  position:relative;
+
+  width:min(440px,100%);
+  max-width:440px;
+
+  padding:26px;
+
+  border-radius:27px;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(15,31,52,.92),
+      rgba(3,10,20,.88)
+    );
+
+  border:1px solid rgba(96,225,255,.32);
+
+  backdrop-filter:blur(20px);
+  -webkit-backdrop-filter:blur(20px);
+
+  box-shadow:
+    0 20px 70px rgba(0,0,0,.55),
+    0 0 30px rgba(0,196,255,.12),
+    inset 0 1px 0 rgba(255,255,255,.12);
+
+  animation:loginFloat 4s ease-in-out infinite;
+}
+
+@keyframes loginFloat{
+  0%,100%{
+    transform:translateY(0);
+  }
+
+  50%{
+    transform:translateY(-5px);
+  }
+}
+
+/* =========================
+   TITLE
+========================= */
+
+h1{
+  margin:0 0 9px;
+
+  text-align:center;
+
+  font-size:30px;
+
+  color:#ecfcff;
+
+  text-shadow:
+    0 0 6px #fff,
+    0 0 15px #00d9ff,
+    0 0 30px #00aaff,
+    0 0 55px rgba(0,200,255,.65);
+
+  animation:titleGlow 2.5s ease-in-out infinite alternate;
+}
+
+@keyframes titleGlow{
+  from{
+    filter:brightness(1);
+  }
+
+  to{
+    filter:brightness(1.25);
+  }
+}
+
+.sub{
+  margin-bottom:23px;
+
+  text-align:center;
+
+  color:#9db9cc;
+
+  font-size:13px;
+
+  letter-spacing:.5px;
+}
+
+/* =========================
+   LOGIN INPUT
+========================= */
+
+.login-card input{
+  width:100%;
+
+  padding:15px;
+
+  border-radius:15px;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(0,8,18,.95),
+      rgba(6,19,34,.9)
+    );
+
+  border:1px solid #35536d;
+
+  color:#fff;
+
+  outline:none;
+
+  font-size:16px;
+
+  transition:.25s;
+}
+
+.login-card input::placeholder{
+  color:#668399;
+}
+
+.login-card input:focus{
+  border-color:#00d9ff;
+
+  box-shadow:
+    0 0 0 3px rgba(0,200,255,.08),
+    0 0 18px rgba(0,200,255,.2);
+}
+
+/* =========================
+   LOGIN BUTTON
+========================= */
+
+.login-card button{
+  width:100%;
+
+  margin-top:12px;
+
+  padding:15px;
+
+  border:0;
+  border-radius:15px;
+
+  background:
+    linear-gradient(
+      100deg,
+      #00a8ff,
+      #5365ff,
+      #8059ff
+    );
+
+  background-size:200% 100%;
+
+  color:#fff;
+
+  font-weight:800;
+  font-size:15px;
+
+  cursor:pointer;
+
+  box-shadow:
+    0 8px 25px rgba(0,125,255,.25);
+
+  animation:buttonGradient 4s linear infinite;
+
+  transition:.25s;
+}
+
+@keyframes buttonGradient{
+  0%{
+    background-position:0% 50%;
+  }
+
+  50%{
+    background-position:100% 50%;
+  }
+
+  100%{
+    background-position:0% 50%;
+  }
+}
+
+.login-card button:active{
+  transform:scale(.97);
+}
+
+.login-msg{
+  min-height:22px;
+
+  margin-top:12px;
+
+  text-align:center;
+
+  font-weight:700;
+}
+
+.hidden{
+  display:none!important;
+}
+
+/* =========================
+   HIỆU ỨNG MỞ APP
+========================= */
+
+.reveal{
+  animation:
+    panelReveal
+    .8s
+    cubic-bezier(.2,.8,.2,1)
+    both;
+}
+
+@keyframes panelReveal{
+
+  0%{
+    opacity:0;
+    transform:
+      translateY(30px)
+      scale(.94);
+
+    filter:blur(12px);
+  }
+
+  60%{
+    opacity:.8;
+    filter:blur(3px);
+  }
+
+  100%{
+    opacity:1;
+
+    transform:
+translateY(0)
+      scale(1);
+
+    filter:blur(0);
+  }
+}
+
+.reveal-item{
+  opacity:0;
+
+  transform:
+    translateY(14px)
+    scale(.98);
+
+  animation:
+    itemReveal
+    .55s
+    ease-out
+    forwards;
+}
+
+@keyframes itemReveal{
+  to{
+    opacity:1;
+
+    transform:
+      translateY(0)
+      scale(1);
+  }
+}
+
+/* =========================
+   CÁC DÒNG
+========================= */
+
+.row{
+  position:relative;
+
+  display:flex;
+
+  align-items:center;
+  justify-content:space-between;
+
+  gap:15px;
+
+  padding:15px 2px;
+
+  border-bottom:
+    1px solid
+    rgba(255,255,255,.055);
+
+  transition:.3s;
+}
+
+.row b{
+  font-size:14px;
+
+  transition:.3s;
+}
+
+.row.active-row b{
+  color:#a8f3ff;
+
+  text-shadow:
+    0 0 8px #00cfff,
+    0 0 18px rgba(0,207,255,.5);
+}
+
+/* =========================
+   CÔNG TẮC
+========================= */
+
+.switch{
+  flex-shrink:0;
+
+  width:60px;
+  height:33px;
+
+  padding:3px;
+
+  border-radius:30px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #1a2636,
+      #27384c
+    );
+
+  border:1px solid #41566d;
+
+  cursor:pointer;
+
+  transition:.3s;
+
+  box-shadow:
+    inset 0 2px 5px rgba(0,0,0,.45),
+    0 3px 8px rgba(0,0,0,.2);
+}
+
+.switch i{
+  display:block;
+
+  width:25px;
+  height:25px;
+
+  border-radius:50%;
+
+  background:
+    radial-gradient(
+      circle at 35% 30%,
+      #fff,
+      #e5faff 55%,
+      #b9d4dd
+    );
+
+  transition:
+    .35s cubic-bezier(.2,.8,.2,1);
+
+  box-shadow:
+    0 2px 6px rgba(0,0,0,.5);
+}
+
+.switch.on{
+  background:
+    linear-gradient(
+      100deg,
+      #008cff,
+      #00d9ff
+    );
+
+  border-color:#76edff;
+
+  box-shadow:
+    0 0 12px rgba(0,210,255,.65),
+    0 0 28px rgba(0,190,255,.3),
+    inset 0 0 10px rgba(255,255,255,.18);
+}
+
+.switch.on i{
+  transform:translateX(27px);
+
+  box-shadow:
+    0 0 7px #fff,
+    0 0 15px #aef8ff,
+    0 0 25px #00d9ff;
+}
+
+.switch.pop{
+  animation:
+    switchPop
+    .45s
+    ease-out;
+}
+
+@keyframes switchPop{
+
+  0%{
+    transform:scale(1);
+  }
+
+  35%{
+    transform:scale(1.18);
+  }
+
+  65%{
+    transform:scale(.92);
+  }
+
+  100%{
+    transform:scale(1);
+  }
+}
+
+/* =========================
+   STATUS
+========================= */
+
+.status{
+  margin-top:16px;
+
+  padding:14px;
+
+  border-radius:15px;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(0,37,54,.65),
+      rgba(3,15,25,.8)
+    );
+
+  border:1px solid
+    rgba(0,200,255,.22);
+
+  color:#bcefff;
+
+  box-shadow:
+    inset 0 0 18px
+    rgba(0,200,255,.035);
+
+  transition:.3s;
+}
+
+.status.active{
+  border-color:
+    rgba(0,220,255,.7);
+
+  box-shadow:
+    0 0 15px
+    rgba(0,200,255,.16),
+    inset 0 0 20px
+    rgba(0,200,255,.08);
+
+  animation:
+    statusPulse
+    .5s
+    ease-out;
+}
+
+@keyframes statusPulse{
+
+  0%{
+    transform:scale(.98);
+  }
+
+  60%{
+    transform:scale(1.015);
+  }
+
+  100%{
+    transform:scale(1);
+  }
+}
+
+/* =========================
+   CONSOLE
+========================= */
+
+.code{
+  margin-top:16px;
+
+  height:220px;
+
+  overflow:hidden;
+
+  padding:14px;
+
+  border-radius:15px;
+
+  background:
+linear-gradient(
+      135deg,
+      rgba(1,6,13,.98),
+      rgba(3,12,21,.96)
+    );
+
+  border:1px solid
+    rgba(0,200,255,.22);
+
+  color:#78e5ff;
+
+  font-family:
+    "SFMono-Regular",
+    Consolas,
+    monospace;
+
+  font-size:11px;
+
+  line-height:1.55;
+
+  white-space:pre-wrap;
+
+  box-shadow:
+    inset 0 0 25px
+    rgba(0,190,255,.045);
+}
+
+/* =========================
+   LOGOUT
+========================= */
+
+#logoutBtn{
+  width:100%;
+
+  margin-top:12px;
+
+  padding:13px;
+
+  border:1px solid
+    rgba(255,255,255,.08);
+
+  border-radius:14px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #151f2d,
+      #1e2c3e
+    );
+
+  color:#fff;
+
+  font-weight:700;
+
+  cursor:pointer;
+
+  transition:.25s;
+}
+
+#logoutBtn:active{
+  transform:scale(.98);
+}
+
+/* =========================
+   IPHONE / MOBILE
+========================= */
+
+@media(max-width:600px){
+
+  .wrap{
+    padding:12px;
+  }
+
+  .card{
+    width:100%;
+    max-width:none;
+
+    padding:20px;
+
+    border-radius:23px;
+
+    max-height:
+      calc(100vh - 24px);
+
+    overflow-y:auto;
+    overflow-x:hidden
